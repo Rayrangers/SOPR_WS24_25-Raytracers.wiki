@@ -8,7 +8,7 @@ The purpose of this document is to outline the technical specifications for the 
 
 ### Intended Audience
 
-- Our professor as well as other groups who took part in the course
+- Our professor *(referred below as "customer")* as well as other groups who took part in the course
 - Any programmer or user interested in a raytracer developed from scratch for educational purposes
 
 ### Product Scope
@@ -22,10 +22,44 @@ The structure of this document is based on the [SRS document](https://gephi.org/
 ### Definitions and Acronyms
 
 - ***BVH***: Bounding Volume Hierarchy, a hierarchical binary tree structure used to improve rendering performance by grouping objects to quickly eliminate large portions of the scene from intersection tests
+- ***Raytracer***: Type of algorithm used to simulate the way light interacts with objects in 3D space to produce realistic-looking images
 
 ## Overall Description
 
-### User Needs
+### Product Perspective
+
+"Raytracer from Scratch" takes an educational approach. Rather than relying on already established libraries for raytracing, this project uses as little external libraries as possible and puts a focus towards understanding the concepts involved "from the ground up". It is not meant to be the fastest or best implementation, instead a robust and reasonably understandable basis for further expansions to the codebase should be established.
+
+### Product Functions
+
+The following requirements were provided by the customer:
+
+- Import of surface models composed of triangles surface models (in .obj/.mtl format)
+- Free selection of the view of the modeled object
+- Free placement of point-shaped light sources
+- 3D preview for view and lighting definition
+- Image calculation through the use of ray tracing
+- Image display on the monitor and storage in a common graphics format
+
+### User Classes and Characteristics
+
+- **Students:** Students may use this project as inspiration for designing their own raytracing architecture
+- **Hobbyists and Enthusiasts:** Anyone with reasonably advanced Java programming skills and an interest in exploring and expanding their knowledge computer graphics
+- **Contributors:** Anyone willing to contribute to the development and enhancement of this open source software
+
+### Operating Environment
+
+As this project is based on Java and the QtJambi GUI framework, it should be able to run on any platform supported by the JVM and QtJambi. Explicitly, the following platforms are supported:
+
+- Microsoft Windows
+- GNU/Linux
+- macOS
+
+### Design and Implementation Constraints
+
+As many already existing raytracing applications use lower-level programming languages like C/C++/Rust etc., this project can equally benefit from the advantages of Java in regards to automatic memory management and has to work around constraints of the language like for example the inability of passing by reference *(as seen in the [HitRecord](https://github.com/Rayrangers/SOPR_WS24_25-Raytracers/blob/c494cf57e9e2efc1d38e91420b79fe45a8a7181e/raytracer/src/main/java/rayrangers/raytracer/algorithm/HitRecord.java#L183) class)*.
+
+### User Documentation
 
 ### Assumptions and Dependencies
 
