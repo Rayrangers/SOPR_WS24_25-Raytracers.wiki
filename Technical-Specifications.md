@@ -21,8 +21,11 @@ The structure of this document is based on the [SRS document](https://gephi.org/
 
 ### Definitions and Acronyms
 
-- ***BVH***: Bounding Volume Hierarchy, a hierarchical binary tree structure used to improve rendering performance by grouping objects to quickly eliminate large portions of the scene from intersection tests
-- ***Raytracer***: Type of algorithm used to simulate the way light interacts with objects in 3D space to produce realistic-looking images
+- ***Raytracer***: Type of algorithm used to simulate the way light interacts with objects in 3D space to produce realistic-looking images.
+- ***Shader***: Component which calculates the surface color of an object based on lighting, material properties, angles, normal vectors and other factors.
+- ***Ray***: A straight line of light that originates from the camera and points in a specified direction. Used to simulate the path of the light from the camera through the scene until hitting an object.
+- ***TrafoMatrix***: Cumulated transformation matrix that represents the transformation of an object and its faces including translation, scaling and rotation.
+- ***BVH***: Bounding Volume Hierarchy, a hierarchical binary tree structure used to improve rendering performance by grouping objects to quickly eliminate large portions of the scene from intersection tests.
 
 ## Overall Description
 
@@ -68,16 +71,52 @@ A brief introduction of how to install and use this software can be found on [th
 Both front- and backend components of "Raytracer from Scratch" are developed in Java and therefore require Java to be installed on the user’s
 system. The project was developed with the OpenJDK 21. For easier cross-development across different operating systems, a predefined Docker [Devcontainer](https://containers.dev/) for Visual Studio Code based on Fedora Linux is provided in the `.devcontainer` directory. It requires Docker to be installed on the host system, either directly on Linux or by using Docker Desktop on macOS and WSL2 on Windows. If the Devcontainer is not used, version 6.8.1 of the [Qt framework](https://doc.qt.io/qt-6/get-and-install-qt.html) and Maven have to be installed manually.
 
-## System Features and Requirements
+## System Requirements
+
+*Due to time constraints, not all planned features and requirements are met in the final release at the end of the semester.*
 
 ### Use Case Diagram
 
-From the requirements [given by the customer](#product-functions), the following diagram visualizes the use cases from both the user's and developer's perspective.
+From the requirements [given by the customer](#product-functions), the following diagram visualizes the use cases from both the user's and developers' perspective *(in German)*.
+
+![use_case_diagram.svg](images/use_case_diagram.svg)
 
 ### Functional Requirements
 
+Functional requirements reflect the technical functionalities the system is supposed to fulfill. In our internal Jira ticketing system, the "Stories" reflect the requirements below.
+
+#### User's Perspective
+
+- As a user, I want to be able to import and export a scene.
+- As a user, I want to freely choose the view of the modeled object.
+- As a user, I want the scene to be rendered photo-realistically.
+- As a user, I want to see how long the rendering process will take.
+- As a user, I want to view the rendered image on my monitor.
+- As a user, I want to be able to cancel the current rendering process.
+- As a user, I want to render and display multiple images simultaneously.
+- As a user, I want to have a 3D preview available.
+
+#### Developers' Perspective
+
+- As a developer, I want the scene to be rendered photo-realistically.
+- As a developer, I would like to have access to the entire project documentation.
+- As a developer, I want to extensively test my code.
+
+#### Product Owner's Perspective
+
+- As a product owner, I would like to have access to the entire project documentation.
+
 ### Nonfunctional Requirements
 
-### System Features
+#### Usability Requirements
 
+- As a user, I want a manual for guidance.
+- As a user, I want a user-friendly interface.
 
+#### Performance Requirements
+
+- As a user, I want the scene to be rendered in a reasonable amount of time.
+
+#### Safety and Security Requirements
+
+As "Raytracer from Scratch" is an educational project, it does not have any safety or security requirements.
