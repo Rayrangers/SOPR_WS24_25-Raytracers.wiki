@@ -8,7 +8,7 @@ The purpose of this document is to outline the technical specifications for the 
 
 ### Intended Audience
 
-- Our professor *(referred below as "customer")* as well as other groups who took part in the course
+- Our professor *(referred to below as "customer")* as well as other groups who took part in the course
 - Any programmer or user interested in a raytracer developed from scratch for educational purposes
 
 ### Product Scope
@@ -61,7 +61,12 @@ As many already existing raytracing applications use lower-level programming lan
 
 ### User Documentation
 
+A brief introduction of how to install and use this software can be found on [this wiki page](https://github.com/Rayrangers/SOPR_WS24_25-Raytracers/wiki/Installation-and-User-Guide).
+
 ### Assumptions and Dependencies
+
+Both front- and backend components of "Raytracer from Scratch" are developed in Java and therefore require Java to be installed on the user’s
+system. The project was developed with the OpenJDK 21. For easier cross-development across different operating systems, a predefined Docker [Devcontainer](https://containers.dev/) for Visual Studio Code based on Fedora Linux is provided in the `.devcontainer` directory. It requires Docker to be installed on the host system, either directly on Linux or by using Docker Desktop on macOS and WSL2 on Windows. If the Devcontainer is not used, version 6.8.1 of the [Qt framework](https://doc.qt.io/qt-6/get-and-install-qt.html) and Maven have to be installed manually.
 
 ## System Features and Requirements
 
