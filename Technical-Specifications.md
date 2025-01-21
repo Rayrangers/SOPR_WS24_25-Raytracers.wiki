@@ -70,10 +70,14 @@ system. The project was developed with the OpenJDK 21. For easier cross-developm
 
 ## System Features and Requirements
 
+### Use Case Diagram
+
+From the requirements [given by the customer](#product-functions), the following diagram visualizes the use cases from both the user's and developer's perspective.
+
 ### Functional Requirements
 
-### External Interface Requirements
+### Nonfunctional Requirements
 
 ### System Features
 
-### Nonfunctional Requirements
+
