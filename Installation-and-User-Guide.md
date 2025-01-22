@@ -1,5 +1,13 @@
 # Installation
 
+## Requirements
+* **Java Runtime Environment (JRE)**: Version 8 or higher.
+
+## Steps to Run
+1. Download the `.jar` file. It can be found [here](https://github.com/Rayrangers/SOPR_WS24_25-Raytracers/releases/tag/v1.0).
+2. Run the application using the following command in your terminal: `java -jar SOPR_WS24_25-Raytracers.jar -path artifacts/scene.json -output artifacts/test.png`
+
+
 # User Guide
 
 ## Main Window
