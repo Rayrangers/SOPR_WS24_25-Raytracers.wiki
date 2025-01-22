@@ -57,7 +57,7 @@ This package contains classes representing the elements of the 3D world being re
 
 ### ***`Hittable`***
 
-The interface `Hittable` represents all objects that can be hit by a ray, including the classes `Scene`, `Entity`, `Face` and `Triangle` from the world package, as well as the classes `BoundingVolumeHierarchy`, `BoundingVolume` and `BoundingBox` from the algorithm package that relate to the BVH tree.
+The interface `Hittable` represents all objects that can be hit by a ray, including the classes `Scene`, `Entity`, `Face` and `Triangle` from the world package, as well as the classes `BoundingVolumeHierarchy`, `BoundingVolume` and `BoundingBox` from the algorithm package that relate to the BVH tree. The UML class diagram below omits the specifics of the BVH tree as they are explained in the [Performance Optimization](#performance-optimization---bounding-volume-hierarchy) section in more detail.
 
 ![interface_hittable.svg](images/interface_hittable.svg)
 
