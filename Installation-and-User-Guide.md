@@ -70,6 +70,7 @@ This section displays the rendered image along with detailed information about t
 * **Number of Light Sources** displays the total number of light sources used in the image.
 * **Render Time** shows the total duration of the rendering process.
 * **Quality** provides an assessment of the final image quality, based on the rendering settings. _(not yet implemented)_
+* **Delete** deletes the rendered image.
 * **Export** allows saving the rendered image as a file.
 
 
