@@ -94,5 +94,5 @@ The menu bar provides the following options:
 * **Edit**:
   - **Undo** reverts the last action. _(not yet implemented)_
 * **Help**:
-  - **Tutorial** provides a detailed guide to using the project. 
-  - **About** provides more information about the project and its code on GitHub. [Link to GitHub Repository](https://github.com/Rayrangers/SOPR_WS24_25-Raytracers)
+  - **Tutorial** provides a detailed guide to use the project. 
+  - **About** provides information about the project and the developers.
