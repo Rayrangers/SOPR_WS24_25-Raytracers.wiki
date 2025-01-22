@@ -10,7 +10,7 @@
 * Added objects are displayed in a list, where they can be selected, deleted, or reconfigured. _(not yet implemented)_
 
 ### Light Sources 
-* The **"+" button** opens the configuration window for light sources to add and set a light source (see [Light source configuration](#lightsources-configuration-window)).
+* The **"+" button** opens the configuration window for light sources to add and set a light source (see [Light source configuration](#light-sources-configuration-window)).
 
 ### Camera
 Here you can configure the settings of the camera.
@@ -40,7 +40,6 @@ Here you can configure the settings of the rendering.
 (obj config image here)
 
 This section allows configuring the properties of the object being added:
-
 * **Position** defines the x-, y-, and z-coordinates of the object in 3D space, determining its exact location. _(not yet implemented)_
 * **Scaling** adjusts the size of the object along the x-, y-, and z-axes. Larger values increase the dimensions, while smaller values shrink the object. _(not yet implemented)_
 * **Rotation** specifies the orientation of the object using x-, y-, and z-axes. _(not yet implemented)_
@@ -48,4 +47,10 @@ This section allows configuring the properties of the object being added:
   - Rotating along the **y-axis** turns the object left or right.
   - Rotating along the **z-axis** spins the object clockwise or counterclockwise.
 
+## Light Sources Configuration Window
+(light sources config image here)
 
+This section allows configuring the properties of the light sources in the scene:
+* **Position** defines the x-, y-, and z-coordinates of the light source, determining its exact location in 3D space. _(not yet implemented)_
+* **Light Intensity** controls the brightness of the light source. Higher values produce stronger lighting, while lower values create softer illumination. _(not yet implemented)_
+* **Color** sets the color of the light source, which influences the overall tone and mood of the scene. _(not yet implemented)_
