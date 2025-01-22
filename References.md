@@ -17,3 +17,5 @@ This page gives an overview over sources used by this project. Additionally, the
 
 - [How to Deploy Qt Jambi Applications - OmixVisualization on GitHub](https://github.com/OmixVisualization/qtjambi/blob/master/www/How-to-deploy-QtJambi-applications.md)
 - [Qt on Docker - Flames of Code (flames-of-code.netlify.app)](https://flames-of-code.netlify.app/blog/qt-on-docker/)
+- [Qt Documentation](https://doc.qt.io/)
+- [Qt Forum](https://forum.qt.io/)
