@@ -4,27 +4,82 @@
 
 ### ***`rayrangers.raytracer.algorithm`***
 
+![package_algorithm.svg](images/package_algorithm.svg)
+
+This package contains classes and interfaces related to the raytracing algorithm, including the core rendering logic, ray representation, and hit record management. Included classes are:
+
+- `Renderer`: Handles the rendering process using raytracing.
+- `Ray`: Represents a ray with an origin and direction.
+- `HitRecord`: Stores information about the intersection of a ray with a hittable object.
+- `Shader`: Calculates the surface color of an object based on lighting, material properties, angles, normal vectors and other factors.
+
 ### ***`rayrangers.raytracer.math`***
+
+![package_math.svg](images/package_math.svg)
+
+This package includes mathematical classes and utilities used in the ray tracing process, such as vectors and transformation matrices. Included classes are:
+
+- `Vector3D`: Represents a vector in 3D space.
+- `Vertex3D`: Represents a point in 3D space.
+- `TrafoMatrix`: Represents a transformation matrix for various transformations, namely translation, scaling and rotation.
 
 ### ***`rayrangers.raytracer.parser`***
 
+![package_parser.svg](images/package_parser.svg)
+
+This package contains parsers for the file formats used in the raytracing process, such as OBJ and MTL files. Included classes are:
+
+- `ObjParser`: Parses Wavefront OBJ files.
+- `MtlParser`: Parses Wavefront MTL files.
+- `SceneParser`: Parses scene descriptions from JSON files.
+
 ### ***`rayrangers.raytracer.view`***
 
+![package_view.svg](images/package_view.svg)
+
+This package includes classes related to the graphical representation of the ray tracing process, such as view panes and pixels. Included classes are:
+
+- `ViewPane`: Represents the view pane where the rendered image is displayed
+- `Pixel`: Represents a single pixel in the view pane
+
 ### ***`rayrangers.raytracer.world`***
+
+![package_world.svg](images/package_world.svg)
+
+This package contains classes representing the elements of the 3D world being rendered, such as cameras, entities, and materials. Included classes are:
+
+`Camera`: Represents the camera in the 3D world
+`Entity`: Represents an entity in the 3D world
+`Material`: Represents a material described by a Wavefront MTL file
+`Scene`: Represents the scene to be rendered
 
 ## Interfaces
 
 ### ***`Hittable`***
 
+The interface `Hittable` represents all objects that can be hit by a ray, including the classes `Scene`, `Entity`, `Face` and `Triangle` from the world package, as well as the classes `BoundingVolumeHierarchy`, `BoundingVolume` and `BoundingBox` that relate to the BVH tree in the algorithm package.
+
 ![interface_hittable.svg](images/interface_hittable.svg)
 
 ### ***`Transformable`***
+
+The interface `Transformable` represents all objects that are transformable in 3D space, including `Entity`, `Vector3D` and `Vertex3D`. Being transformable embraces being ...
+
+- translatable in x1/x2/x3-direction
+- scalable in x1/x2/x3-direction
+- rotatable around the x1/x2/x3-axis
+
+The advantage of this interface is that it reduces the number of operations needed to apply transformations. Instead of performing each transformation step on every vertex individually, a cumulative transformation matrix is computed once and then applied to each vertex using the `transform` method.
+
+However, the case of `Camera` is treated differently. Since a camera is not scalable, this class does not implement the `Transformable` interface. Instead, the scaling or rotation operations are executed on the position vertex and the three base vectors of the camera individually.
 
 ![interface_transformable.svg](images/interface_transformable.svg)
 
 ## Performance Optimization - Bounding Volume Hierarchy
 
-A Bounding Volume Hierarchy is used to enhance runtime performance of the raytracer.
+![bvh_uml.svg](images/bvh_uml.svg)
+
+A Bounding Volume Hierarchy is used to enhance runtime performance of the raytracer during the rendering process.
 
 ### GoF Pattern - Composite
 
